@@ -27,7 +27,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; 
                  script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; 
-                 style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://cdn.jsdelivr.net; 
+                 style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; 
                  font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; 
                  img-src 'self' data: https:;">
 
@@ -98,8 +98,6 @@
     <!-- Custom Modern Stylesheet -->
     <link rel="stylesheet" href="./css/style.css">
 
-    <!-- Lenis for Smooth Scrolling -->
-    <script src="https://unpkg.com/lenis@1.0.45/dist/lenis.min.js"></script>
     <!-- Immediate Theme Initialization (Prevents FOUC) -->
     <script>
         (function () {
@@ -120,7 +118,6 @@
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
             <a class="navbar-brand mono" href="#" aria-label="Vijaykumar Nayak Home">
-                <span class="brand-dot"></span>
                 <span>VN_DEV<span class="text-accent">.py</span></span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -181,35 +178,12 @@
 
                     <div class="hero-actions">
                         <a href="./assets/resume.pdf" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-main btn-pulse">
+                            class="btn btn-main">
                             <i class="bi bi-download"></i> Get Resume
                         </a>
                         <button class="btn btn-outline-custom copy-email-btn" data-email="hello@vijaynayak.dev">
                             <i class="bi bi-copy"></i> Copy Email
                         </button>
-                        <a href="#contact" class="btn btn-outline-custom">
-                            <i class="bi bi-chat-dots"></i> Get In Touch
-                        </a>
-                    </div>
-
-                    <!-- Quick Stats Grid -->
-                    <div class="hero-stats">
-                        <div class="stat-item">
-                            <span class="stat-value">4+</span>
-                            <span class="stat-label">Years Production Exp</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-value">3+</span>
-                            <span class="stat-label">Full ERP Systems Built</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-value">15+ Yr</span>
-                            <span class="stat-label">Legacy Migrations</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-value">99.9%</span>
-                            <span class="stat-label">System Reliability</span>
-                        </div>
                     </div>
                 </div>
 
@@ -218,22 +192,20 @@
                         <!-- Profile Card Header -->
                         <div class="profile-card-header">
                             <div class="d-flex align-items-center gap-2">
-                                <span class="status-dot"></span>
                                 <span class="mono fs-small text-primary-custom">SYS_ID: VJ_NAYAK</span>
                             </div>
                             <span class="badge-remote mono">Remote / Hybrid</span>
                         </div>
 
-                        <!-- Profile Avatar with Glow -->
+                        <!-- Profile Avatar -->
                         <div class="profile-avatar-container">
-                            <div class="photo-glow"></div>
                             <img src="./img/photo.webp" alt="Vijaykumar Nayak - Backend Engineer & Software Developer" class="profile-bento-img" width="180" height="180" loading="eager">
                         </div>
 
                         <!-- Profile Specs -->
                         <div class="profile-card-body">
                             <div class="text-center mb-3">
-                                <h3 class="fs-5 mb-1 text-primary-custom fw-bold">Vijaykumar Nayak</h3>
+                                <p class="fs-5 mb-1 text-primary-custom fw-bold">Vijaykumar Nayak</p>
                                 <p class="mono text-accent small mb-0">Backend Engineer</p>
                             </div>
 
@@ -271,7 +243,7 @@
 
         <!-- 01. About Section -->
         <section id="about" class="container section-padding">
-            <h2 class="section-label reveal-on-scroll">01. About_Me</h2>
+            <h2 class="section-label reveal-on-scroll">01. About Me</h2>
             <div class="row g-4">
                 <div class="col-lg-8">
                     <div class="glass-panel p-4 p-md-5 reveal-on-scroll">
@@ -298,7 +270,7 @@
                 <div class="col-lg-4">
                     <div class="bento-card reveal-on-scroll delay-1">
                         <div class="mono text-accent mb-3"># CORE_APPROACH</div>
-                        <h4 class="text-primary-custom mb-3">Engineering Principles</h4>
+                        <h3 class="h4 text-primary-custom mb-3">Engineering Principles</h3>
                         <ul class="skill-list mb-0">
                             <li><strong class="text-primary-custom">Correctness First:</strong> Strict relational constraints, atomic transactions, zero data corruption.</li>
                             <li><strong class="text-primary-custom">Domain-Driven:</strong> Software shaped around physical workflows (BOM, stock, calibration).</li>
@@ -312,7 +284,7 @@
 
         <!-- 02. Featured Systems & Architecture -->
         <section id="systems" class="container section-padding">
-            <h2 class="section-label reveal-on-scroll">02. Systems_&_Projects</h2>
+            <h2 class="section-label reveal-on-scroll">02. Systems & Projects</h2>
             <p class="text-secondary-custom mb-5 max-w-700 reveal-on-scroll">
                 A selection of production-grade backend engines and enterprise systems engineered from the ground up for operations and manufacturing.
             </p>
@@ -443,7 +415,7 @@
 
         <!-- 03. Technical Skills Bento Grid -->
         <section id="skills" class="container section-padding">
-            <h2 class="section-label reveal-on-scroll">03. Technical_Skills</h2>
+            <h2 class="section-label reveal-on-scroll">03. Technical Skills</h2>
             <div class="row g-4">
                 
                 <!-- Skill Card 1: Core Backend -->
@@ -451,9 +423,9 @@
                     <div class="bento-card">
                         <div class="mono text-accent mb-3"># BACKEND_&_APIS</div>
                         <div class="mb-3 fs-3">
-                            <i class="devicon-python-plain text-accent me-2" data-bs-toggle="tooltip" data-bs-title="Python 3.x Scripting, Async & Core OOP"></i>
-                            <i class="devicon-django-plain icon-adaptive me-2" data-bs-toggle="tooltip" data-bs-title="Django Framework & ORM"></i>
-                            <i class="devicon-fastapi-plain text-info" data-bs-toggle="tooltip" data-bs-title="High performance API concepts"></i>
+                            <i class="devicon-python-plain text-accent me-2" tabindex="0" role="img" aria-label="Python 3.x Scripting, Async & Core OOP" data-bs-toggle="tooltip" data-bs-title="Python 3.x Scripting, Async & Core OOP"></i>
+                            <i class="devicon-django-plain icon-adaptive me-2" tabindex="0" role="img" aria-label="Django Framework & ORM" data-bs-toggle="tooltip" data-bs-title="Django Framework & ORM"></i>
+                            <i class="devicon-fastapi-plain text-info" tabindex="0" role="img" aria-label="High performance API concepts" data-bs-toggle="tooltip" data-bs-title="High performance API concepts"></i>
                         </div>
                         <ul class="skill-list">
                             <li>Python, Django, Django REST Framework (DRF)</li>
@@ -469,9 +441,9 @@
                     <div class="bento-card">
                         <div class="mono text-accent mb-3"># DATA_&_MODELING</div>
                         <div class="mb-3 fs-3">
-                            <i class="devicon-postgresql-plain text-info me-2" data-bs-toggle="tooltip" data-bs-title="PostgreSQL Relational DB"></i>
-                            <i class="devicon-mysql-plain icon-adaptive me-2" data-bs-toggle="tooltip" data-bs-title="MySQL Database"></i>
-                            <i class="devicon-redis-plain text-danger" data-bs-toggle="tooltip" data-bs-title="Redis In-Memory Store"></i>
+                            <i class="devicon-postgresql-plain text-info me-2" tabindex="0" role="img" aria-label="PostgreSQL Relational DB" data-bs-toggle="tooltip" data-bs-title="PostgreSQL Relational DB"></i>
+                            <i class="devicon-mysql-plain icon-adaptive me-2" tabindex="0" role="img" aria-label="MySQL Database" data-bs-toggle="tooltip" data-bs-title="MySQL Database"></i>
+                            <i class="devicon-redis-plain text-danger" tabindex="0" role="img" aria-label="Redis In-Memory Store" data-bs-toggle="tooltip" data-bs-title="Redis In-Memory Store"></i>
                         </div>
                         <ul class="skill-list">
                             <li>PostgreSQL & MySQL Schema Design (3NF)</li>
@@ -487,9 +459,9 @@
                     <div class="bento-card">
                         <div class="mono text-accent mb-3"># ASYNC_&_WORKERS</div>
                         <div class="mb-3 fs-3">
-                            <i class="bi bi-cpu text-accent me-2" data-bs-toggle="tooltip" data-bs-title="Celery Distributed Task Queue"></i>
-                            <i class="bi bi-file-earmark-spreadsheet text-success me-2" data-bs-toggle="tooltip" data-bs-title="Excel & Data Processing (openpyxl/pandas)"></i>
-                            <i class="bi bi-file-earmark-pdf text-danger" data-bs-toggle="tooltip" data-bs-title="PDF Generation (WeasyPrint/ReportLab)"></i>
+                            <i class="bi bi-cpu text-accent me-2" tabindex="0" role="img" aria-label="Celery Distributed Task Queue" data-bs-toggle="tooltip" data-bs-title="Celery Distributed Task Queue"></i>
+                            <i class="bi bi-file-earmark-spreadsheet text-success me-2" tabindex="0" role="img" aria-label="Excel & Data Processing (openpyxl/pandas)" data-bs-toggle="tooltip" data-bs-title="Excel & Data Processing (openpyxl/pandas)"></i>
+                            <i class="bi bi-file-earmark-pdf text-danger" tabindex="0" role="img" aria-label="PDF Generation (WeasyPrint/ReportLab)" data-bs-toggle="tooltip" data-bs-title="PDF Generation (WeasyPrint/ReportLab)"></i>
                         </div>
                         <ul class="skill-list">
                             <li>Celery & Redis Distributed Task Queues</li>
@@ -505,10 +477,10 @@
                     <div class="bento-card">
                         <div class="mono text-accent mb-3"># DEPLOYMENT_&_INFRA</div>
                         <div class="mb-3 fs-3">
-                            <i class="devicon-linux-plain icon-adaptive me-2" data-bs-toggle="tooltip" data-bs-title="Linux Server Administration (Ubuntu/Debian)"></i>
-                            <i class="devicon-nginx-plain text-success me-2" data-bs-toggle="tooltip" data-bs-title="Nginx Reverse Proxy"></i>
-                            <i class="devicon-docker-plain text-primary me-2" data-bs-toggle="tooltip" data-bs-title="Docker Containers"></i>
-                            <i class="devicon-git-plain text-warning" data-bs-toggle="tooltip" data-bs-title="Git Version Control"></i>
+                            <i class="devicon-linux-plain icon-adaptive me-2" tabindex="0" role="img" aria-label="Linux Server Administration (Ubuntu/Debian)" data-bs-toggle="tooltip" data-bs-title="Linux Server Administration (Ubuntu/Debian)"></i>
+                            <i class="devicon-nginx-plain text-success me-2" tabindex="0" role="img" aria-label="Nginx Reverse Proxy" data-bs-toggle="tooltip" data-bs-title="Nginx Reverse Proxy"></i>
+                            <i class="devicon-docker-plain text-primary me-2" tabindex="0" role="img" aria-label="Docker Containers" data-bs-toggle="tooltip" data-bs-title="Docker Containers"></i>
+                            <i class="devicon-git-plain text-warning" tabindex="0" role="img" aria-label="Git Version Control" data-bs-toggle="tooltip" data-bs-title="Git Version Control"></i>
                         </div>
                         <ul class="skill-list">
                             <li>Linux Server Administration & Systemd Services</li>
@@ -524,9 +496,9 @@
                     <div class="bento-card">
                         <div class="mono text-accent mb-3"># DOMAIN_&_SPECIFICATIONS</div>
                         <div class="mb-3 fs-3">
-                            <i class="bi bi-diagram-3 text-accent me-2" data-bs-toggle="tooltip" data-bs-title="System Architecture & Flow"></i>
-                            <i class="bi bi-journal-text icon-adaptive me-2" data-bs-toggle="tooltip" data-bs-title="BRS / SRS Specifications"></i>
-                            <i class="bi bi-shield-check text-info" data-bs-toggle="tooltip" data-bs-title="Auditability & Compliance"></i>
+                            <i class="bi bi-diagram-3 text-accent me-2" tabindex="0" role="img" aria-label="System Architecture & Flow" data-bs-toggle="tooltip" data-bs-title="System Architecture & Flow"></i>
+                            <i class="bi bi-journal-text icon-adaptive me-2" tabindex="0" role="img" aria-label="BRS / SRS Specifications" data-bs-toggle="tooltip" data-bs-title="BRS / SRS Specifications"></i>
+                            <i class="bi bi-shield-check text-info" tabindex="0" role="img" aria-label="Auditability & Compliance" data-bs-toggle="tooltip" data-bs-title="Auditability & Compliance"></i>
                         </div>
                         <ul class="skill-list">
                             <li>Translating complex operational workflows into BRS/SRS technical specs</li>
@@ -542,7 +514,7 @@
 
         <!-- 04. Career Journey (Single-Rail Timeline) -->
         <section id="journey" class="container section-padding">
-            <h2 class="section-label reveal-on-scroll">04. Career_Journey</h2>
+            <h2 class="section-label reveal-on-scroll">04. Career Journey</h2>
             <div class="row">
                 <div class="col-lg-10">
                     <div class="experience-timeline">
@@ -629,13 +601,13 @@
 
         <!-- 05. Domain Experience -->
         <section id="domain" class="container section-padding">
-            <h2 class="section-label reveal-on-scroll">05. Domain_Experience</h2>
+            <h2 class="section-label reveal-on-scroll">05. Domain Experience</h2>
             <div class="row g-4">
                 <div class="col-md-6 col-lg-3 reveal-on-scroll">
                     <div class="domain-card">
                         <div class="d-flex align-items-center mb-3">
                             <i class="bi bi-boxes fs-4 text-accent me-2"></i>
-                            <h4 class="text-primary-custom mb-0 fs-5">Manufacturing</h4>
+                            <h3 class="text-primary-custom mb-0 fs-5">Manufacturing</h3>
                         </div>
                         <p class="text-secondary-custom fs-small mb-0">
                             Multi-level BOM, dynamic inventory ledgers, shop-floor production stages, and ISO calibration management with rigorous audit trails.
@@ -647,7 +619,7 @@
                     <div class="domain-card">
                         <div class="d-flex align-items-center mb-3">
                             <i class="bi bi-people fs-4 text-accent me-2"></i>
-                            <h4 class="text-primary-custom mb-0 fs-5">HR & Payroll</h4>
+                            <h3 class="text-primary-custom mb-0 fs-5">HR & Payroll</h3>
                         </div>
                         <p class="text-secondary-custom fs-small mb-0">
                             Image-verified attendance kiosks, shift & overtime modeling, leave policies, and automated end-of-month payroll computation.
@@ -659,7 +631,7 @@
                     <div class="domain-card">
                         <div class="d-flex align-items-center mb-3">
                             <i class="bi bi-database-check fs-4 text-accent me-2"></i>
-                            <h4 class="text-primary-custom mb-0 fs-5">Legacy Migration</h4>
+                            <h3 class="text-primary-custom mb-0 fs-5">Legacy Migration</h3>
                         </div>
                         <p class="text-secondary-custom fs-small mb-0">
                             Transforming 10–20 years of disparate Excel sheets and legacy records into relational models with 100% data fidelity.
@@ -671,7 +643,7 @@
                     <div class="domain-card">
                         <div class="d-flex align-items-center mb-3">
                             <i class="bi bi-lightning-charge fs-4 text-accent me-2"></i>
-                            <h4 class="text-primary-custom mb-0 fs-5">Process Automation</h4>
+                            <h3 class="text-primary-custom mb-0 fs-5">Process Automation</h3>
                         </div>
                         <p class="text-secondary-custom fs-small mb-0">
                             Replacing friction-heavy paper and manual routines with background queues, automated alert emails, and dynamic PDF reports.
@@ -683,7 +655,7 @@
 
         <!-- 06. Interactive Terminal / API Playground -->
         <section id="terminal" class="container section-padding">
-            <h2 class="section-label reveal-on-scroll">06. Interactive_Terminal</h2>
+            <h2 class="section-label reveal-on-scroll">06. Interactive Terminal</h2>
             <div class="row justify-content-center">
                 <div class="col-lg-10 reveal-on-scroll">
                     <div class="terminal-window">
@@ -782,8 +754,9 @@
     <!-- Bootstrap 5 JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
-    <!-- Custom Scripts -->
-    <script src="js/animations.js"></script>
+    <!-- Lenis & Custom Scripts -->
+    <script src="https://unpkg.com/lenis@1.0.45/dist/lenis.min.js" defer></script>
+    <script src="js/animations.js" defer></script>
     <script src="js/typewriter.js"></script>
     <script src="js/terminal.js"></script>
     <script src="js/main.js"></script>

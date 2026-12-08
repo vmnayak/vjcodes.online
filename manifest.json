@@ -4,8 +4,8 @@
     "description": "Portfolio of Vijaykumar Nayak, Backend Engineer specializing in Python, Django & APIs.",
     "start_url": "/",
     "display": "standalone",
-    "background_color": "#0a0a0c",
-    "theme_color": "#0a0a0c",
+    "background_color": "#090a0f",
+    "theme_color": "#090a0f",
     "orientation": "portrait",
     "icons": [
         {

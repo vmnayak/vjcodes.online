@@ -5,27 +5,29 @@
 let lenis;
 
 if (typeof Lenis !== 'undefined') {
-    lenis = new Lenis()
+    lenis = new Lenis();
 
     function raf(time) {
-        lenis.raf(time)
-        requestAnimationFrame(raf)
+        lenis.raf(time);
+        requestAnimationFrame(raf);
     }
 
-    requestAnimationFrame(raf)
+    requestAnimationFrame(raf);
 }
 
-// 5. Scroll Reveal Animation
+// 5. Scroll Reveal Animation (reveal once)
 const revealElements = document.querySelectorAll('.reveal-on-scroll');
-const observerReveal = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-        } else {
-            // remove to replay animation when scrolling back up
-            entry.target.classList.remove('visible');
-        }
-    });
-}, { threshold: 0.15 });
+if (!('IntersectionObserver' in window)) {
+    revealElements.forEach(el => el.classList.add('visible'));
+} else {
+    const observerReveal = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12 });
 
-revealElements.forEach(el => observerReveal.observe(el));
+    revealElements.forEach(el => observerReveal.observe(el));
+}

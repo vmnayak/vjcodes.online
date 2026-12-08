@@ -49,12 +49,21 @@ Content-Type: application/json
 }</pre>`,
 
         'contact': `Email: <a href="mailto:hello@vijaynayak.dev" style="color: #64ffda;">hello@vijaynayak.dev</a>
-LinkedIn: <a href="https://linkedin.com/in/vijaykumar-nayak-b935b0130" target="_blank" style="color: #64ffda;">linkedin.com/in/vijaykumar-nayak-b935b0130</a>
-GitHub: <a href="https://github.com/vmnayak" target="_blank" style="color: #64ffda;">github.com/vmnayak</a>`,
+LinkedIn: <a href="https://linkedin.com/in/vijaykumar-nayak-b935b0130" target="_blank" rel="noopener noreferrer" style="color: #64ffda;">linkedin.com/in/vijaykumar-nayak-b935b0130</a>
+GitHub: <a href="https://github.com/vmnayak" target="_blank" rel="noopener noreferrer" style="color: #64ffda;">github.com/vmnayak</a>`,
 
         'whoami': 'guest@vjcodes-box (permissions: read-only | invited-to-collaborate: true)',
         'sudo': 'Permission denied: Nice attempt, but this box is secured by Django RBAC.'
     };
+
+    function escapeHtml(str) {
+        return str
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
 
     function executeCommand(inputCmd) {
         const cmd = inputCmd.trim().toLowerCase();
@@ -66,16 +75,17 @@ GitHub: <a href="https://github.com/vmnayak" target="_blank" style="color: #64ff
             return;
         }
 
+        const safeInput = escapeHtml(inputCmd);
         let response = '';
         if (commands[cmd]) {
             response = commands[cmd];
         } else if (cmd.startsWith('curl')) {
             response = commands['curl'];
         } else {
-            response = `<span style="color: #f87171;">zsh: command not found: ${inputCmd}</span>. Type <span class="text-accent">help</span> for commands.`;
+            response = `<span style="color: #f87171;">zsh: command not found: ${safeInput}</span>. Type <span class="text-accent">help</span> for commands.`;
         }
 
-        termOutput.innerHTML += `<div class="mb-2"><span class="prompt">vj@server:~$</span> ${inputCmd}<br>${response}</div>`;
+        termOutput.innerHTML += `<div class="mb-2"><span class="prompt">vj@server:~$</span> ${safeInput}<br>${response}</div>`;
         
         if (termBody) {
             termBody.scrollTop = termBody.scrollHeight;
